@@ -5,12 +5,15 @@ AI organisation across AI/ML infrastructure, LLMs & agents, modelling / data
 science and AI-integrated technology, including the internal adoption of
 coding agents with a control plane on AWS Bedrock.
 
+- **Head of Advanced Computing, Sandbox Wealth** (2025–2026) — built the AI,
+  ML and quantum computing capability of a wealth-management fintech from the
+  ground up: GenAI, agentic AI, quantum optimisation, MLOps.
 - **Co-founder & CTO, Algoritmica.AI** (2018–2021) — built an AI platform for
   credit risk from scratch; EUR 500k pre-seed; 10+ financial institutions;
   exit through the acquisition of the IP.
-- **Before that:** Director Data Science @ Artefact · Principal Data Scientist
+- **Other roles:** Director Data Science @ Artefact · Principal Data Scientist
   @ Satispay (quantum optimisation with D-Wave, +37.5% conversion) · Docebo
-  (grew the AI team from 3 to 18).
+  (co-led the growth of the AI team from 3 to 18).
 - **Lecturer** in Quantum Machine Learning at the Executive Master of
   Ca' Foscari Challenge School.
 
