@@ -24,7 +24,7 @@ coding agents with a control plane on AWS Bedrock.
 | project | what it is |
 |---|---|
 | [ai-stack](https://github.com/CalogeroZarbo/ai-stack-showcase) | Self-hosted AI platform: an agent fleet with an orchestrator and isolated workers, shared memory (agentmemory + Neo4j), dual-GPU inference, least-privilege networks. |
-| [llama-scheduler](https://github.com/CalogeroZarbo/llama-scheduler-showcase) | FastAPI proxy in front of llama.cpp's router mode: model routing, Qwen3 XML → OpenAI JSON tool-call conversion, cost tracking, rate limiting. |
+| [llama-scheduler](https://github.com/CalogeroZarbo/llama-scheduler-showcase) | Multi-engine inference scheduler with one OpenAI-compatible endpoint: picks the backend per model (llama.cpp for dense models, Strata or Basalt for a large MoE), hands the GPUs over safely between engines, converts Qwen tool calls, tracks cost per caller. |
 | [regina-bench](https://github.com/CalogeroZarbo/regina-bench-showcase) | A/B harness for inference engines: deterministic graders, decision gates, McNemar on paired verdicts. |
 | [basalt](https://github.com/CalogeroZarbo/basalt) | Fork of a local inference engine for NVIDIA Blackwell. |
 | [quantum_training](https://github.com/CalogeroZarbo/quantum_training) | Quantum computing experiments on D-Wave Leap. |
